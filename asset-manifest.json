@@ -1,12 +1,12 @@
 {
   "files": {
     "main.css": "/reactwebsitenew/static/css/main.ee2d9bb5.css",
-    "main.js": "/reactwebsitenew/static/js/main.8299f7c9.js",
+    "main.js": "/reactwebsitenew/static/js/main.139d98fb.js",
     "static/media/html.png": "/reactwebsitenew/static/media/html.35d52cccade672738a81.png",
     "static/media/canva.png": "/reactwebsitenew/static/media/canva.30f52d68d4e9d782ad31.png",
     "static/media/pro-1.png": "/reactwebsitenew/static/media/pro-1.304f97a0d3d319157def.png",
+    "static/media/cv_sarvesh.pdf": "/reactwebsitenew/static/media/cv_sarvesh.17a05e2640994b713cdb.pdf",
     "static/media/pro-3.png": "/reactwebsitenew/static/media/pro-3.d17fa190e8ccf5566076.png",
-    "static/media/cv_sarvesh.pdf": "/reactwebsitenew/static/media/cv_sarvesh.54b83ece8a446b050759.pdf",
     "static/media/pro-4.png": "/reactwebsitenew/static/media/pro-4.ca12794281c563fdd6fd.png",
     "static/media/Postgresql.png": "/reactwebsitenew/static/media/Postgresql.99d7da9230ec5e4f4c18.png",
     "static/media/port-2.jpg": "/reactwebsitenew/static/media/port-2.a4682f71fe7bede0df15.jpg",
@@ -22,10 +22,10 @@
     "index.html": "/reactwebsitenew/index.html",
     "static/media/star.svg": "/reactwebsitenew/static/media/star.5cf927422480d229a40c40654eeed1a9.svg",
     "main.ee2d9bb5.css.map": "/reactwebsitenew/static/css/main.ee2d9bb5.css.map",
-    "main.8299f7c9.js.map": "/reactwebsitenew/static/js/main.8299f7c9.js.map"
+    "main.139d98fb.js.map": "/reactwebsitenew/static/js/main.139d98fb.js.map"
   },
   "entrypoints": [
     "static/css/main.ee2d9bb5.css",
-    "static/js/main.8299f7c9.js"
+    "static/js/main.139d98fb.js"
   ]
 }
