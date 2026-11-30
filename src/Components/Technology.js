@@ -7,12 +7,12 @@ import tech_image_4 from "../assets/photoshop.png";
 import tech_image_5 from "../assets/react-js.png";
 import tech_image_6 from "../assets/nodejs.svg";
 import tech_image_7 from "../assets/Postgresql.png";
-import tech_image_8 from "../assets/wix.png";
+import tech_image_8 from "../assets/figma.webp";
 import tech_image_9 from "../assets/canva.png";
 
 const Technology = () => {
   return (
-    <section className="technology" id="3">
+    <section className="technology" id="4">
       <div className="section-wrapper g-design">
         <div className="container">
           <div className="top-heading text-center">
@@ -47,6 +47,14 @@ const Technology = () => {
                   <span class="text-sm-tech">Photoshop</span>
                 </div>
                 <div className="image-box">
+                  <img src={tech_image_8} alt="" />
+                  <span class="text-sm-tech">Figma</span>
+                </div>
+                <div className="image-box">
+                  <img src={tech_image_9} alt="" />
+                  <span class="text-sm-tech">Canva</span>
+                </div>
+                <div className="image-box">
                   <img src={tech_image_5} alt="" />
                   <span class="text-sm-tech">React js</span>
                 </div>
@@ -57,14 +65,6 @@ const Technology = () => {
                 <div className="image-box">
                   <img src={tech_image_7} alt="" />
                   <span class="text-sm-tech">PostgreSQL</span>
-                </div>
-                <div className="image-box">
-                  <img src={tech_image_8} alt="" />
-                  <span class="text-sm-tech">Wix</span>
-                </div>
-                <div className="image-box">
-                  <img src={tech_image_9} alt="" />
-                  <span class="text-sm-tech">Canva</span>
                 </div>
               </div>
             </div>

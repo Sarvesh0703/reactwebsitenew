@@ -3,7 +3,7 @@ import "./FeaturedWorkStyle.css";
 
 const FeaturedWork = () => {
   return (
-    <section className="featured" id="3">
+    <section className="featured" id="5">
       <div className="section-wrapper g-design">
         <div className="container">
           <div class="top-heading text-center">
@@ -18,19 +18,19 @@ const FeaturedWork = () => {
               <div className="row">
                 <div className="col-sm-12 col-lg-3">
                   <div className="page-wrapper">
-                    <div className="number-center">50+</div>
+                    <div className="number-center">30+</div>
                     <div className="page-title">Projects Completed</div>
                   </div>
                 </div>
                 <div className="col-sm-12 col-lg-3">
                   <div className="page-wrapper">
-                    <div className="number-center">40+</div>
+                    <div className="number-center">25+</div>
                     <div className="page-title">Happy Clients</div>
                   </div>
                 </div>
                 <div className="col-sm-12 col-lg-3">
                   <div className="page-wrapper">
-                    <div className="number-center">2+</div>
+                    <div className="number-center">3</div>
                     <div className="page-title">Years Experience</div>
                   </div>
                 </div>

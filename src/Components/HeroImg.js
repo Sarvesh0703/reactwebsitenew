@@ -58,7 +58,7 @@ const HeroImg = () => {
               color: "#fff",
             }}
           >
-            I have 2+ years of experience building modern, responsive, and
+            I have 3 years of experience building modern, responsive, and
             user-friendly web experiences using React.js and modern frontend
             technologies.
           </p>

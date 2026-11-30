@@ -77,11 +77,11 @@ const Header = () => {
               </li>
               <li>
                 <a
-                  href="#2"
-                  className={activeSection === "2" ? "active" : ""}
+                  href="#5"
+                  className={activeSection === "5" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
-                  About Me
+                  How we work
                 </a>
               </li>
               <li>
@@ -90,10 +90,10 @@ const Header = () => {
                   className={activeSection === "4" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
-                  How we work
+                  Technologies
                 </a>
               </li>
-              <li>
+              {/* <li>
                 <a
                   href="#5"
                   className={activeSection === "5" ? "active" : ""}
@@ -101,7 +101,7 @@ const Header = () => {
                 >
                   Projects
                 </a>
-              </li>
+              </li> */}
               <li>
                 <a
                   href="#6"
