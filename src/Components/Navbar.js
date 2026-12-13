@@ -1,13 +1,32 @@
 import React, { useEffect, useState } from "react";
 import { RiMenu3Line } from "react-icons/ri";
 import { IoCloseSharp } from "react-icons/io5";
+import { Link } from "react-router-dom";
+// import { GoArrowDownRight } from "react-icons/go";
+import { HiDownload } from "react-icons/hi";
+import resume from "../assets/cv_sarvesh.pdf";
 import "./NavbarStyle.css";
-import logo from "../assets/portfolio_logo.svg";
+// import logo from "../assets/logo.png";
 
 const Header = () => {
   const [activeSection, setActiveSection] = useState("");
   const [click, setClick] = useState(false);
   const [color, setColor] = useState(false);
+
+  const handleDownload = () => {
+    fetch(resume)
+      .then((response) => response.blob())
+      .then((blob) => {
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "resume.pdf";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        window.URL.revokeObjectURL(url);
+      });
+  };
 
   const handleClick = () => setClick(!click);
 
@@ -47,15 +66,27 @@ const Header = () => {
   }, []);
 
   return (
-    <div className={color ? "header header-bg" : "header"}>
+    <div
+      className={
+        color ? "header header-bg" : "header bg-background/70 border-b"
+      }
+    >
       <div className="container">
         <div className="row align-items-center">
           <div className="col-sm-3 col-lg-3">
             <a href="" className="logo">
-              <img src={logo} alt="Logo" width="64" />
+              {/* <img src={logo} alt="Logo" width="150" /> */}
+              <div class="logo-section">
+                <h1 class="zyimsYvC">
+                  <strong class="logo-icon">✦</strong>
+                </h1>
+                <h1 class="text-name">
+                  <strong>Sarvesh</strong>
+                </h1>
+              </div>
             </a>
           </div>
-          <div className="col-sm-9 col-lg-9">
+          <div className="col-sm-6 col-lg-6">
             <ul className={click ? "nav-menu active" : "nav-menu"}>
               <li>
                 <a
@@ -68,8 +99,8 @@ const Header = () => {
               </li>
               <li>
                 <a
-                  href="#3"
-                  className={activeSection === "3" ? "active" : ""}
+                  href="#2"
+                  className={activeSection === "2" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
                   Services
@@ -77,11 +108,11 @@ const Header = () => {
               </li>
               <li>
                 <a
-                  href="#5"
-                  className={activeSection === "5" ? "active" : ""}
+                  href="#3"
+                  className={activeSection === "3" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
-                  How we work
+                  Projects
                 </a>
               </li>
               <li>
@@ -93,15 +124,15 @@ const Header = () => {
                   Technologies
                 </a>
               </li>
-              {/* <li>
+              <li>
                 <a
                   href="#5"
                   className={activeSection === "5" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
-                  Projects
+                  How we work
                 </a>
-              </li> */}
+              </li>
               <li>
                 <a
                   href="#6"
@@ -119,6 +150,12 @@ const Header = () => {
                 <RiMenu3Line size={28} style={{ color: "#fff" }} />
               )}
             </div>
+          </div>
+          <div className="col-sm-3 col-lg-3" style={{ textAlign: "right" }}>
+            <Link to="/" onClick={handleDownload} className="commonBtn">
+              <span>Download CV</span>
+              <HiDownload className="arrow" />
+            </Link>
           </div>
         </div>
       </div>

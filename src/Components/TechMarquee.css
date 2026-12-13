@@ -1,0 +1,109 @@
+
+.tech-marquee {
+  width: 100%;
+  background: color-mix(in oklab, var(--card) 40%, transparent);
+  border-top: 1px solid #292a2e;
+  border-bottom: 1px solid #292a2e;
+  overflow: hidden;
+}
+
+.tech-marquee-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 24px 0;
+  overflow: hidden;
+}
+
+.tech-marquee-heading {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 1.98px;
+  color: var(--muted-foreground);
+  font-family: var(--font-jetbrains-mono);
+  margin-bottom: 16px;
+}
+
+/* Marquee Wrapper */
+
+.marquee-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Infinite Track */
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 100s linear infinite;
+  will-change: transform;
+}
+
+/* Each Group */
+
+.marquee-group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 40px;
+  padding-right: 40px;
+}
+
+/* Items */
+
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  white-space: nowrap;
+  color: var(--muted-foreground);
+  font-size: 16px;
+  font-family: var(--font-inter);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.marquee-item:hover {
+  color: var(--primary);
+}
+
+.marquee-dot {
+  color: var(--border-color);
+  font-size: 18px;
+}
+
+/* Infinite Animation */
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .tech-marquee-container {
+    padding: 20px 0;
+  }
+
+  .marquee-track {
+    animation-duration: 35s;
+  }
+
+  .marquee-group {
+    gap: 25px;
+    padding-right: 25px;
+  }
+
+  .marquee-item {
+    gap: 25px;
+    font-size: 13px;
+  }
+}

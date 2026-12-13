@@ -66,7 +66,7 @@ const Projects = () => {
   }, []);
 
   return (
-    <section className="projects" id="5">
+    <section className="projects" id="3">
       <div className="section-wrapper g-design">
         <div className="container">
           <div className="top-heading text-center">
