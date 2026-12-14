@@ -1,47 +1,56 @@
-:root {
-  --ba-color-2: #1c2333;
+.featured {
+  position: relative;
 }
 
-.featured {
-  padding-top: 80px;
-  padding-bottom: 100px;
-  background-color: #1b1b1b80;
+.featured .container{
+   padding: 128px 24px;
+  max-width: 1280px;
+  margin: auto;
+  overflow: hidden;
+}
+
+.featured .top-heading{
+  margin-bottom: 56px;
 }
 
 .featured .page-wrapper {
   text-align: center;
-  padding: 24px;
-  background-color: #1b1b1bcc;
-  border: 1px solid #ffffff1a;
-  border-radius: 12px;
+  padding: 28px;
+  background-color: 
+color-mix(in oklab, var(--card) 30%, transparent);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
   transition: all 0.5s;
 }
 
-.featured .page-wrapper:hover {
+/* .featured .page-wrapper:hover {
   transform: translateY(-5px);
   border-color: var(--first-color);
-}
+} */
 
 .featured .page-wrapper .number-center {
-  font-size: 36px;
-  line-height: 40px;
-  margin-bottom: 10px;
-  color: var(--first-color);
-  font-weight: 700;
+      font-size: 60px;
+    line-height: 1;
+    font-family: var(--font-instrument-serif);
+    color: 
+color-mix(in oklab, var(--primary) 50%, transparent);
+    font-style: italic;
+    font-weight: 500;
 }
 
 .featured .page-wrapper .page-title {
-  font-size: 16px;
-  line-height: 24px;
-  color: #9ca3af;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 12px;
+  font-family: var(--font-inter);
+  color: var(--muted-foreground);
 }
 
-.featured .page-wrapper:hover {
+/* .featured .page-wrapper:hover {
   border-color: var(--first-color);
-}
+} */
 
 .section-1 {
-  max-width: 920px;
   margin-left: auto;
   margin-right: auto;
 }

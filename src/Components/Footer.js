@@ -8,13 +8,13 @@ import { FaYoutube } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <div className="footer">
+    <div className="footer border-t">
       <div className="footer-bottom">
         <div className="container">
           <div className="row align-items-center">
             <div className="col-lg-6 col-sm-12 foot_bottom_1">
               <p className="foot_bottom">
-                &copy;2025 Code. All Rights Reserved.
+                &copy;2025 Code with love &#10084;. All Rights Reserved.
               </p>
             </div>
             <div className="col-lg-6 col-sm-12">

@@ -30,7 +30,7 @@ const Header = () => {
 
   const handleClick = () => setClick(!click);
 
-  const sectionIds = ["1", "2", "3", "4", "5", "6"];
+  const sectionIds = ["1", "2", "3", "4", "5", "6", "7"];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -73,7 +73,7 @@ const Header = () => {
     >
       <div className="container">
         <div className="row align-items-center">
-          <div className="col-sm-3 col-lg-3">
+          <div className="col-sm-2 col-lg-2">
             <a href="" className="logo">
               {/* <img src={logo} alt="Logo" width="150" /> */}
               <div class="logo-section">
@@ -86,7 +86,7 @@ const Header = () => {
               </div>
             </a>
           </div>
-          <div className="col-sm-6 col-lg-6">
+          <div className="col-sm-8 col-lg-8">
             <ul className={click ? "nav-menu active" : "nav-menu"}>
               <li>
                 <a
@@ -130,13 +130,22 @@ const Header = () => {
                   className={activeSection === "5" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
-                  How we work
+                  Featured Work
                 </a>
               </li>
               <li>
                 <a
                   href="#6"
                   className={activeSection === "6" ? "active" : ""}
+                  onClick={() => setClick(false)}
+                >
+                  Experience
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#7"
+                  className={activeSection === "7" ? "active" : ""}
                   onClick={() => setClick(false)}
                 >
                   Contact Us
@@ -151,7 +160,7 @@ const Header = () => {
               )}
             </div>
           </div>
-          <div className="col-sm-3 col-lg-3" style={{ textAlign: "right" }}>
+          <div className="col-sm-2 col-lg-2" style={{ textAlign: "right" }}>
             <Link to="/" onClick={handleDownload} className="commonBtn">
               <span>Download CV</span>
               <HiDownload className="arrow" />

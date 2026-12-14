@@ -13,16 +13,20 @@ import tech_image_9 from "../assets/canva.png";
 const Technology = () => {
   return (
     <section className="technology" id="4">
+      <div className="absolute inset-0 ember-glow pointer-events-none"></div>
+      <div className="absolute inset-0 grid-bg pointer-events-none"></div>
       <div className="section-wrapper g-design">
         <div className="container">
-          <div className="top-heading text-center">
-            <span class="common-heading">Technologies</span>
+          <div className="top-heading">
+            <div className="common-heading">
+              <span className="heading-bg"></span> Technologies
+            </div>
             <h2>
-              Technologies I Work With
+              Technologies I work with modern tools for modern
+              <span className="font-itailic"> solutions</span>.
             </h2>
-            <p>Modern tools for modern solutions</p>
           </div>
-          <div className="row">
+          <div className="row marginTop">
             <div className="col-lg-12">
               <div className="technology-img">
                 <div className="image-box">

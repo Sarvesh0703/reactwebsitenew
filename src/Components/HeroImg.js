@@ -26,7 +26,6 @@ const HeroImg = () => {
     <div className="hero home-mockup" id="1">
       <div className="absolute inset-0 ember-glow pointer-events-none"></div>
       <div className="absolute inset-0 grid-bg pointer-events-none"></div>
-      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent"></div>
       <div className="gradient-box"></div>
       <div className="main-content">
         <div className="content">

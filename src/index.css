@@ -19,11 +19,20 @@
   --foreground: #fafafa;
   --primary: #ffb627;
   --ring: #ffb627;
+  --tw-gradient-via: #ffb627;
   --card: #0b0b0d;
   --card-foreground: #fafafa;
   --border-color: #e8e7de1f;
   --muted: #1a1a1e;
   --muted-foreground: #a3a3a0;
+  --color-emerald-300: lab(83.9203% -48.7124 13.8849);
+  --color-emerald-400: lab(75.0771% -60.7313 19.4147);
+  --color-emerald-500: lab(66.9756% -58.27 19.5419);
+  --color-emerald-600: lab(55.0481% -49.9246 15.93);
+  --color-rose-300: lab(76.6339% 38.3549 9.68835);
+  --color-rose-400: lab(64.4125% 63.0291 19.2068);
+  --color-sky-300: lab(80.3307% -20.2945 -31.385);
+  --color-sky-400: lab(70.687% -23.6078 -45.9483);
   --blur-sm: 8px;
   --blur-xl: 24px;
   --blur-2xl: 40px;
@@ -52,6 +61,18 @@
 .bg-background\/70 {
   background-color:
     color-mix(in oklab, var(--background) 70%, transparent);
+}
+
+.font-itailic {
+  font-family: var(--font-instrument-serif);
+  font-weight: 500;
+  font-style: italic;
+  font-size: 70px;
+  color: var(--primary);
+}
+
+.border-t{
+  border-top: 1px solid var(--border-color);
 }
 
 body {
@@ -152,10 +173,10 @@ ul {
   transform: translateY(1.2px);
 }
 
-.defaultBtn .arrow {
+.defaultBtn .arrow,
+.slide-controls .arrow {
   display: inline-block;
   font-size: 18px;
-  margin-left: 3px;
   transition: transform 0.4s ease;
 }
 
@@ -170,34 +191,27 @@ ul {
   border-color: color-mix(in oklab, var(--foreground) 30%, transparent);
 }
 
-.serv-btn {
-  color: var(--text-color);
-  font-weight: 400;
-  transition: all 0.3s ease;
-  font-size: 14px;
-}
-
-.serv-btn:hover {
-  color: var(--text-color);
-  text-decoration: underline;
-}
-
-.view-btn {
+.viewBtn {
   position: relative;
-  overflow: hidden;
-  color: #000;
-  background: var(--first-color);
-  min-width: 120px !important;
-  height: 40px !important;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50px;
-  padding: 12px 18px;
-  font-size: 12px;
+  background: transparent;
+  color: var(--primary);
+  padding: 0;
   font-weight: 500;
-  line-height: 1.5rem;
-  transition: 0.5s;
+  font-family: var(--font-inter);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.commonBtn.viewBtn:hover .arrow {
+  transform: translateX(1.2px);
+}
+
+.slide-controls:hover .arrow {
+  transform: translateX(-1.2px);
+}
+
+.slide-controls:hover .arrow-right {
+  transform: translateX(1.2px);
 }
 
 /* /////////////////// BUTTON CSS END /////////////////// */
@@ -223,6 +237,7 @@ ul {
   letter-spacing: -1.2px;
   font-weight: 600;
   line-height: 1.08;
+  margin-bottom: 0;
 }
 
 .top-heading p {
@@ -301,20 +316,6 @@ ul {
     margin: 0 auto;
   }
 
-  .customButton.button-1 {
-    min-width: 140px;
-    height: 38px;
-    padding: 10px 12px;
-    font-size: 14px;
-  }
-
-  .customButton.button-2 {
-    min-width: 140px;
-    height: 38px;
-    padding: 10px 12px;
-    font-size: 14px;
-  }
-
   .section-wrapper {
     padding-bottom: 0px;
   }
@@ -329,12 +330,6 @@ ul {
 
   .top-heading {
     margin-bottom: 2rem;
-  }
-
-  .view-btn {
-    min-width: 120px;
-    height: 35px;
-    padding: 10px 10px;
   }
 
   .common-heading {

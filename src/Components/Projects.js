@@ -6,7 +6,8 @@ import project_img_3 from "../assets/pro-2.png";
 import project_img_4 from "../assets/pro-4.png";
 import project_img_5 from "../assets/pro-1.png";
 import { Link } from "react-router-dom";
-import { GoArrowUpRight } from "react-icons/go";
+import { GoArrowLeft } from "react-icons/go";
+import { GoArrowRight } from "react-icons/go";
 
 const slideData = [
   {
@@ -66,15 +67,18 @@ const Projects = () => {
   }, []);
 
   return (
-    <section className="projects" id="3">
+    <section className="projects border-t" id="3">
       <div className="section-wrapper g-design">
         <div className="container">
-          <div className="top-heading text-center">
-            <span className="common-heading">Featured Projects</span>
-            <h2 className="">Interactive Portfolio</h2>
-            <p>
-             Dive into a curated selection of our recent work that and modern technology.
-            </p>
+          <div className="top-heading">
+            <div className="common-heading">
+              <span className="heading-bg"></span> Featured Projects |
+              Interactive Portfolio
+            </div>
+            <h2>
+              Dive into a curated selection of our recent work that and modern
+              <span className="font-itailic"> technology</span>.
+            </h2>
           </div>
           <div className="slide-wrapper">
             {slideData.map((slide, index) => (
@@ -86,15 +90,17 @@ const Projects = () => {
                   <div className="slide-text">
                     <h2>{slide.title}</h2>
                     <div className="projects-tag-container">
-                      <div className="project-tag">Brand identity</div>
-                      <div className="project-tag">UI&amp;UX</div>
-                      <div className="project-tag">Graphic design</div>
-                      <div className="project-tag">Web development</div>
+                      <div className="project-tag bg-emerald">
+                        Brand identity
+                      </div>
+                      <div className="project-tag bg-yellow">UI/UX</div>
+                      <div className="project-tag bg-rose">Graphic design</div>
+                      <div className="project-tag bg-sky">Web development</div>
                     </div>
                     <p>{slide.description}</p>
-                    <Link to={slide.link} className="customButton view-btn button-1">
+                    <Link to={slide.link} className="commonBtn viewBtn">
                       <span>View Project</span>{" "}
-                      <GoArrowUpRight className="arrow" />
+                      <GoArrowRight className="arrow" />
                     </Link>
                   </div>
                   <div className="slide-image">
@@ -107,10 +113,10 @@ const Projects = () => {
 
           <div className="slide-controls">
             <button type="button" onClick={prevSlide}>
-              &larr;&nbsp; Prev
+              <GoArrowLeft className="arrow" />Prev
             </button>
             <button type="button" onClick={nextSlide}>
-              Next &nbsp;&rarr;
+              Next<GoArrowRight className="arrow arrow-right" />
             </button>
           </div>
         </div>

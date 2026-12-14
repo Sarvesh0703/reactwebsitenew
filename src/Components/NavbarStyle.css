@@ -178,6 +178,10 @@ html {
   .logo span {
     font-size: 24px;
   }
+
+  .header .commonBtn{
+    display: none;
+  }
 }
 
 @media (max-width: 576px) {

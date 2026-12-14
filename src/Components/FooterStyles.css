@@ -1,16 +1,18 @@
 .footer {
   width: 100%;
-  padding: 1rem 0 1rem 0;
-  background: #a9a9a90d;
+  max-width: 1200px;
+  padding: 30px 12px;
+  margin: auto;
 }
 
 .footer-bottom p {
   text-align: left;
   font-size: 14px;
   font-weight: 400;
-  line-height: 16px;
+  line-height: 1.4;
+  font-family: var(--font-geist);
   margin-bottom: 0;
-  color: #9ca3af;
+  color: var(--muted-foreground);
 }
 
 .footer-container {

@@ -6,7 +6,7 @@ import star_icon from "../assets/star.svg";
 
 const ContactContent = () => {
   return (
-    <section className="contact-section" id="6">
+    <section className="contact-section" id="7">
       <div className="section-wrapper g-design">
         <div className="container">
           <div className="top-heading text-center">
