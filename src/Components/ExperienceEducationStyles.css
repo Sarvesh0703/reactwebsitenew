@@ -3,7 +3,7 @@
 }
 
 .ee-container {
-  padding: 128px 24px;
+  padding: 96px 24px;
   max-width: 1280px;
   margin: auto;
   overflow: hidden;
@@ -189,13 +189,13 @@
 }
 
 .ee-description {
-      font-weight: 400;
-    font-size: 16px;
-    line-height: 1.6;
-    max-width: 480px;
-    margin-top: 12px;
-    font-family: var(--font-inter);
-    color: var(--muted-foreground);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 480px;
+  margin-top: 12px;
+  font-family: var(--font-inter);
+  color: var(--muted-foreground);
 }
 
 .ee-skills {
@@ -207,13 +207,13 @@
 }
 
 .ee-skills span {
-      padding: 7px 11px;
-    font-size: 11px;
-    color: var(--muted-foreground);
-    border: 1px solid var(--border-color);
-    border-radius: 5px;
-    background: var(--muted);
-    transition: 0.3s ease;
+  padding: 7px 11px;
+  font-size: 11px;
+  color: var(--muted-foreground);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  background: var(--muted);
+  transition: 0.3s ease;
 }
 
 /* Center Ripple Dot */
@@ -298,23 +298,33 @@
 .ee-footer-line {
   width: 60px;
   height: 1px;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    var(--border-color),
-    transparent
-  );
+  background: linear-gradient(90deg,
+      transparent,
+      var(--border-color),
+      transparent);
 }
 
 /* Tablet & Mobile */
 
-@media (max-width: 768px) {
-  .ee-section {
-    padding: 75px 5%;
+@media (max-width: 1020px) {
+  .ee-heading p {
+    margin-top: 24px;
   }
+}
 
+@media (max-width: 991px) {
+  .ee-heading p {
+    margin-top: 24px;
+  }
+}
+
+@media (max-width: 768px) {
   .ee-heading {
     margin-bottom: 55px;
+  }
+
+  .ee-heading p {
+    margin-top: 24px;
   }
 
   .ee-timeline::before {
@@ -349,19 +359,17 @@
   }
 }
 
+@media (max-width: 576px) {
+  .ee-heading p {
+    margin-top: 24px;
+  }
+}
+
 /* Small Mobile */
 
 @media (max-width: 480px) {
-  .ee-section {
-    padding: 65px 16px;
-  }
-
   .ee-heading h2 {
     font-size: 30px;
-  }
-
-  .ee-heading p {
-    font-size: 13px;
   }
 
   .ee-item {
@@ -377,8 +385,12 @@
     padding: 22px 16px;
   }
 
-  .ee-card h3 {
-    font-size: 16px;
+  .ee-category {
+    font-size: 9px;
+  }
+
+  .ee-description {
+    font-size: 15px;
   }
 
   .ee-skills span {

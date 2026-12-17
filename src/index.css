@@ -65,13 +65,13 @@
 
 .font-itailic {
   font-family: var(--font-instrument-serif);
-  font-weight: 500;
+  font-weight: 400;
   font-style: italic;
   font-size: 70px;
   color: var(--primary);
 }
 
-.border-t{
+.border-t {
   border-top: 1px solid var(--border-color);
 }
 
@@ -234,7 +234,7 @@ ul {
   padding-bottom: .05em;
   font-size: 48px;
   font-family: var(--font-inter);
-  letter-spacing: -1.2px;
+  letter-spacing: -0.25px;
   font-weight: 600;
   line-height: 1.08;
   margin-bottom: 0;
@@ -316,6 +316,14 @@ ul {
     margin: 0 auto;
   }
 
+  .top-heading h2 {
+    font-size: 36px;
+  }
+
+  .font-itailic {
+    font-size: 36px;
+  }
+
   .section-wrapper {
     padding-bottom: 0px;
   }
@@ -328,11 +336,7 @@ ul {
     font-size: 14px;
   }
 
-  .top-heading {
-    margin-bottom: 2rem;
-  }
-
   .common-heading {
-    margin-bottom: 2rem;
+    margin-bottom: 20px;
   }
 }

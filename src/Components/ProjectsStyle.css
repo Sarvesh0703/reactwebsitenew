@@ -365,7 +365,7 @@
   }
 
   .slide {
-    top: 15px;
+    top: 0px;
   }
 
   .slide-content {
@@ -373,15 +373,18 @@
   }
 
   .slide-text h2 {
-    font-size: 22px;
-    margin-top: 0;
+    font-size: 21px;
     margin-bottom: 18px;
+    margin-top: 56px;
   }
 
   .slide-text p {
-    font-size: 13px;
     line-height: 1.6;
     margin-bottom: 20px;
+  }
+
+  .projects .container {
+    padding: 96px 24px;
   }
 
   .projects-tag-container {
@@ -416,14 +419,6 @@
 @media (max-width: 380px) {
   .slide-wrapper {
     min-height: 580px;
-  }
-
-  .slide-text h2 {
-    font-size: 19px;
-  }
-
-  .slide-text p {
-    font-size: 12px;
   }
 
   .project-tag {

@@ -103,8 +103,8 @@
 
 @media (max-width: 576px) {
   .services {
-    padding-top: 30px;
-    padding-bottom: 50px;
+    position: relative;
+    padding: 96px 24px;
   }
 
   .section-tag {
@@ -121,6 +121,7 @@
 
   .services-list {
     grid-gap: 20px;
+    margin-top: 56px;
   }
 
   .services-list h2 {

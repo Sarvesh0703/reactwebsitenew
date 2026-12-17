@@ -85,19 +85,30 @@
 
 .text-sm-tech {
   font-size: 14px;
-  color: #d1d5db;
+  color: var(--muted-foreground);
   line-height: 20px;
 }
 
 @media (max-width: 576px) {
   .technology {
-    padding-top: 30px;
-    padding-bottom: 50px;
+    padding: 96px 24px;
+  }
+
+  .technology .container {
+    padding: 0;
+  }
+
+  .image-box {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .marginTop {
+    margin-top: 56px;
   }
 
   .technology-img {
     gap: 20px;
-    margin-top: 20px;
   }
 
   .image-box img {

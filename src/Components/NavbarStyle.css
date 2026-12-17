@@ -9,6 +9,7 @@ html {
   width: 100%;
   z-index: 999;
   padding: 4px 0;
+  height: 64px;
   border-bottom: 1px solid #e8e7de1f;
   background: #070708;
   display: flex;
@@ -46,12 +47,18 @@ html {
   gap: 10px;
 }
 
+.logo h1 {
+  font-size: 24px;
+  margin-bottom: 0;
+  color: var(--foreground);
+}
+
 .logo-section .text-name {
   margin: 0;
   font-size: 22px;
   font-weight: 500;
   font-family: var(--font-geist);
-  color: rgb(255, 255, 255);
+  color: var(--foreground);
   letter-spacing: 0px;
 }
 
@@ -63,7 +70,7 @@ html {
 
 .nav-menu {
   display: flex;
-  gap: 28px;
+  gap: 26px;
   list-style: none;
   align-items: center;
   justify-content: center;
@@ -76,7 +83,7 @@ html {
   font-size: 14px;
   margin-left: 0;
   font-weight: 400;
-  font-family: var(--font-family-text);
+  font-family: var(--font-geist);
   line-height: 1.4;
   text-decoration: none;
   transition: all 300ms ease;
@@ -96,6 +103,28 @@ html {
 .hamburger {
   display: none;
   cursor: pointer;
+}
+
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 998;
+}
+
+/* Menu above overlay */
+.nav-menu {
+  position: relative;
+  z-index: 999;
+}
+
+.hamburger {
+  position: relative;
+  z-index: 1001;
 }
 
 .scrollToTop {
@@ -142,17 +171,20 @@ html {
     position: absolute;
     top: 0;
     right: 0;
+    gap: 16px;
     backdrop-filter: blur(12px);
-    background-color: #0a0a0af2;
-    width: 240px;
+    background-color: var(--background);
+    width: 85vw;
+    max-width: 320px;
     height: 100vh;
     display: flex;
     flex-direction: column;
-    padding: 80px 30px 30px 30px;
+    padding: 70px 30px 30px 30px;
     align-items: start;
     justify-content: flex-start;
     transform: translateX(100%);
     opacity: 0;
+    border-left: 1px solid var(--border-color);
     visibility: hidden;
     transition: transform 0.4s ease, opacity 0.4s ease, visibility 0.4s ease;
   }
@@ -166,30 +198,26 @@ html {
 
   .nav-menu a {
     margin-left: 0;
-    color: #fff;
+    color: var(--muted-foreground);
     font-size: 16px;
+    font-weight: 500;
   }
 
   .hamburger svg {
     color: #fff !important;
   }
 
-  .logo h1,
-  .logo span {
-    font-size: 24px;
-  }
-
-  .header .commonBtn{
+  .header .commonBtn {
     display: none;
   }
 }
 
 @media (max-width: 576px) {
   .scrollToTop {
-    bottom: 65px;
-    right: 15px;
+    bottom: 70px;
+    right: 20px;
     padding: 10px;
-    width: 50px;
-    height: 50px;
+    width: 45px;
+    height: 45px;
   }
 }

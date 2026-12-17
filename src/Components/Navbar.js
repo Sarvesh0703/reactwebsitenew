@@ -65,6 +65,14 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = click ? "hidden" : "auto";
+
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, [click]);
+
   return (
     <div
       className={
@@ -154,11 +162,18 @@ const Header = () => {
             </ul>
             <div className="hamburger" onClick={handleClick}>
               {click ? (
-                <IoCloseSharp size={28} style={{ color: "#000" }} />
+                <IoCloseSharp size={21} style={{ color: "#e8e7de1f" }} />
               ) : (
-                <RiMenu3Line size={28} style={{ color: "#fff" }} />
+                <RiMenu3Line size={21} style={{ color: "#e8e7de1f" }} />
               )}
             </div>
+
+            {click && (
+              <div
+                className="menu-overlay"
+                onClick={() => setClick(false)}
+              ></div>
+            )}
           </div>
           <div className="col-sm-2 col-lg-2" style={{ textAlign: "right" }}>
             <Link to="/" onClick={handleDownload} className="commonBtn">
