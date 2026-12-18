@@ -87,7 +87,7 @@
 }
 
 .serv-icons {
-  fill: var(--primary);
+  color: var(--primary);
 }
 
 /* .gradient-line {

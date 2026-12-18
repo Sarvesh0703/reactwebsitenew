@@ -92,7 +92,7 @@ html {
 .nav-menu a.active {
   color: var(--primary);
   font-weight: 400;
-  border-bottom: 2px solid var(--primary);
+  border-bottom: 1px solid var(--primary);
 }
 
 .nav-menu a:hover {
@@ -132,8 +132,8 @@ html {
   bottom: 50px;
   right: 30px;
   padding: 10px;
-  width: 48px;
-  height: 48px;
+  width: 46px;
+  height: 46px;
   font-size: 21px;
   background-color: var(--primary);
   border: none;
@@ -174,7 +174,7 @@ html {
     gap: 16px;
     backdrop-filter: blur(12px);
     background-color: var(--background);
-    width: 85vw;
+    width: 80vw;
     max-width: 320px;
     height: 100vh;
     display: flex;

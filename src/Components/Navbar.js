@@ -164,7 +164,7 @@ const Header = () => {
               {click ? (
                 <IoCloseSharp size={21} style={{ color: "#e8e7de1f" }} />
               ) : (
-                <RiMenu3Line size={21} style={{ color: "#e8e7de1f" }} />
+                <RiMenu3Line size={24} style={{ color: "#e8e7de1f" }} />
               )}
             </div>
 

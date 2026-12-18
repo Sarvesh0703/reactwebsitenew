@@ -62,25 +62,35 @@
   aspect-ratio: 3/2;
   object-fit: contain;
   padding: 12px;
-  margin-bottom: 8px;
-  cursor: pointer;
-  border-radius: 10px;
-  background: var(--ba-color-2);
-  transition: transform 0.5s ease;
-}
-
-.technology-img .image-box:hover img {
-  transform: translateY(-10px);
+  margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    background: var(--ba-color-2);
+    color: var(--muted-foreground);
+    border: 1px solid var(--border-color);
+    background: var(--muted);
+    transition: 0.3s ease;
+    transition: transform 0.5s ease;
 }
 
 .image-box {
   display: grid;
   text-align: center;
-  padding: 18px;
+  padding: 24px;
   background-color: #1b1b1bcc;
-  border: 1px solid #ffffff1a;
+  background-color:
+    color-mix(in oklab, var(--card) 30%, transparent);
+  border: 1px solid var(--border-color);
   border-radius: 12px;
   transition: all 0.5s;
+}
+
+.technology-img .image-box:hover img{
+  border-color: var(--primary);
+}
+
+.technology-img .image-box:hover img {
+  transform: translateY(-10px);
 }
 
 .text-sm-tech {

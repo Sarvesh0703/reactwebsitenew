@@ -1,10 +1,9 @@
 import React from "react";
 import "./Services.css";
 import { FaCode } from "react-icons/fa6";
-import { FaCropSimple } from "react-icons/fa6";
-import { FaAppStore } from "react-icons/fa6";
 import { Link } from "react-router-dom";
-import { GoArrowUpRight } from "react-icons/go";
+import { LuLayers } from "react-icons/lu";
+import { MdOutlineDesktopWindows } from "react-icons/md";
 
 const Services = () => {
   return (
@@ -12,9 +11,15 @@ const Services = () => {
       <div className="section-wrapper g-design">
         <div className="">
           <div className="top-heading">
-            <div className="common-heading"><span className="heading-bg"></span> Our Services</div>
-            <h2>At the core of our offerings lies a commitment to delivering smart,<br /> scalable, and future-ready
-             <span className="font-itailic"> solutions</span>.</h2>
+            <div className="common-heading">
+              <span className="heading-bg"></span> Our Services
+            </div>
+            <h2>
+              At the core of our offerings lies a commitment to delivering
+              smart,
+              <br /> scalable, and future-ready
+              <span className="font-itailic"> solutions</span>.
+            </h2>
           </div>
           <div className="row">
             <div className="services-list">
@@ -32,23 +37,23 @@ const Services = () => {
               </div>
               <div className="services-card">
                 <Link className="icon_box">
-                  <FaCropSimple size={35} className="serv-icons" />
+                  <MdOutlineDesktopWindows size={35} className="serv-icons" />
                 </Link>
-                <h3>Web Design</h3>
+                <h3>Frontend Development</h3>
                 <p>
-                  A clean, responsive layout ensures accessibility across
-                  devices, while strategic use of typography and color enhances
-                  user engagement.
+                  I create responsive, user-friendly interfaces with clean code
+                  and seamless performance across all devices.
                 </p>
               </div>
-                <div className="services-card">
+              <div className="services-card">
                 <Link className="icon_box">
-                  <FaAppStore size={35} className="serv-icons" />
+                  <LuLayers size={35} className="serv-icons" />
                 </Link>
-                <h3>App Design</h3>
+                <h3>Responsive Web Design</h3>
                 <p>
-                  Responsive layouts and accessible features make the app usable
-                  across various devices and demographics. Building Apps for All Devices and Users.
+                  I create responsive, accessible layouts that deliver a smooth,
+                  consistent, and engaging user experience across all devices
+                  and screen sizes.
                 </p>
               </div>
             </div>
