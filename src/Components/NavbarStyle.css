@@ -132,13 +132,13 @@ html {
   bottom: 50px;
   right: 30px;
   padding: 10px;
-  width: 52px;
-  height: 52px;
+  width: 45px;
+  height: 45px;
   font-size: 18px;
-  background-color: rgb(58 58 58);
-  border: 2px solid var(--first-color);
+  background-color: var(--muted);
+  border: none;
   color: white;
-  border-radius: 50%;
+  border-radius: 30px;
   cursor: pointer;
   opacity: 0;
   line-height: 0;
@@ -149,8 +149,8 @@ html {
 }
 
 .scrollToTop:hover {
-  background-color: var(--first-color);
-  color: #000;
+  background-color: var(--primary);
+  color: var(--card);
 }
 
 .scrollToTop.show {

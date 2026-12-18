@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { FaArrowUp } from "react-icons/fa";
+import { FaArrowUpLong } from "react-icons/fa6";
 import "./NavbarStyle.css";
 
 const ScrollToTopButton = () => {
@@ -27,7 +27,7 @@ const ScrollToTopButton = () => {
       onClick={scrollToTop}
       aria-label="Scroll to top"
     >
-      <FaArrowUp />
+      <FaArrowUpLong />
     </button>
   );
 };
