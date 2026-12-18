@@ -123,17 +123,7 @@
     grid-gap: 20px;
     margin-top: 56px;
   }
-
-  .services-list h2 {
-    font-size: 18px;
-    margin-top: 25px;
-  }
-
-  .services-list p {
-    margin-bottom: 15px;
-    font-size: 14px;
-  }
-
+  
   .serv-icons {
     width: 35px !important;
   }

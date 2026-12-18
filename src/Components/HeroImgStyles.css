@@ -143,6 +143,7 @@
   margin: auto;
   font-size: 18px;
   font-weight: 400;
+  text-align: center;
   text-transform: none;
   line-height: 1.6;
   font-family: var(--font-inter);
@@ -283,21 +284,10 @@
     font-size: 1.5rem;
   }
 
-  .hero .content p {
-    font-size: 18px;
-  }
-
   /* .type_txt {
     display: none;
   } */
 
-  .hero .content .title_txt {
-    font-size: 14px !important;
-  }
-
-  .hero .content {
-    max-width: 470px;
-  }
 }
 
 @media screen and (max-width: 576px) {
@@ -336,12 +326,5 @@
 
   .hero {
     height: auto;
-  }
-
-  .hero .content .title_txt {
-    font-size: 14px !important;
-    line-height: 24px !important;
-    text-align: left;
-    max-width: 100%;
   }
 }
